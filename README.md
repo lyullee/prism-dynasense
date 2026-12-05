@@ -8,6 +8,15 @@ PRISM-DynaSense is a small, local research application combining an event-driven
 
 ![Actual calculation dashboard](docs/screenshots/desktop.png)
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [What version 0.1.0 actually calculates](#what-version-010-actually-calculates)
+- **Getting started** · [Install and run](#install-and-run) · [Reproducible example](#reproducible-example)
+- **Evidence and limitations** · [Read the results correctly](#read-the-results-correctly)
+- **License and citation** · [Ownership and dependencies](#ownership-and-dependencies)
+<!-- readme-navigation:end -->
+
 ## What version 0.1.0 actually calculates
 
 The implemented scenario is **pressurized hydrogen gas release → delayed ignition → upstream isolation → continued downstream residual release → thermal exposure**. Pressure and inventory evolve with time. Every sensitivity sample re-executes that model, including the events and the PRISM dose conversion.
